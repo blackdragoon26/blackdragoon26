@@ -15,7 +15,7 @@
 
 <!-- DADJOKE_START -->
 ### Worst Dad Joke of the day ￣\_(ツ)_/￣ 
-> What did the fish say when it swam into a wall? Damn!
+> what do you call a dog that can do magic tricks? a labracadabrador
 <!-- DADJOKE_END -->
 
 <p>I know you laughed, now pay up &nbsp;<a href="https://buymeacoffee.com/sankalpjha"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="BuyMeACoffee" height="26" align="absmiddle"></a></p>
