@@ -15,7 +15,7 @@
 
 <!-- DADJOKE_START -->
 ### Worst Dad Joke of the day ￣\_(ツ)_/￣ 
-> A man walks into a bar and orders helicopter flavor chips. The barman replies “sorry mate we only do plain”
+> What do you get when you cross a rabbit with a water hose? Hare spray.
 <!-- DADJOKE_END -->
 
 <p>I know you laughed, now pay up &nbsp;<a href="https://buymeacoffee.com/sankalpjha"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="BuyMeACoffee" height="26" align="absmiddle"></a></p>
