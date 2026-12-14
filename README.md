@@ -15,7 +15,7 @@
 
 <!-- DADJOKE_START -->
 ### Worst Dad Joke of the day ￣\_(ツ)_/￣ 
-> What do you get when you cross a rabbit with a water hose? Hare spray.
+> This morning I was wondering where the sun was, but then it dawned on me.
 <!-- DADJOKE_END -->
 
 <p>I know you laughed, now pay up &nbsp;<a href="https://buymeacoffee.com/sankalpjha"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="BuyMeACoffee" height="26" align="absmiddle"></a></p>
