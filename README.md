@@ -15,7 +15,7 @@
 
 <!-- DADJOKE_START -->
 ### Worst Dad Joke of the day ￣\_(ツ)_/￣ 
-> I was wondering why the frisbee was getting bigger, then it hit me.
+> Is there a hole in your shoe? No… Then how’d you get your foot in it?
 <!-- DADJOKE_END -->
 
 <p>I know you laughed, now pay up &nbsp;<a href="https://buymeacoffee.com/sankalpjha"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="BuyMeACoffee" height="26" align="absmiddle"></a></p>
